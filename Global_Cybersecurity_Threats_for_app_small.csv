@@ -1,0 +1,301 @@
+type,value,source,Country,Year,Attack Type,Target Industry,Financial Loss (in Million $),Number of Affected Users,Attack Source,Security Vulnerability Type,Defense Mechanism Used,Incident Resolution Time (in Hours)
+event,Man-in-the-Middle | Australia | Banking,global_cyber_threats_kaggle,Australia,2021,Man-in-the-Middle,Banking,82.04,828293,Insider,Weak Passwords,Antivirus,64
+event,Malware | Australia | IT,global_cyber_threats_kaggle,Australia,2022,Malware,IT,41.67,945897,Insider,Weak Passwords,Firewall,66
+event,Ransomware | Brazil | Banking,global_cyber_threats_kaggle,Brazil,2019,Ransomware,Banking,88.63,701522,Insider,Social Engineering,VPN,10
+event,Phishing | Russia | IT,global_cyber_threats_kaggle,Russia,2017,Phishing,IT,89.22,791350,Nation-state,Social Engineering,Antivirus,32
+event,Ransomware | Australia | Government,global_cyber_threats_kaggle,Australia,2017,Ransomware,Government,27.38,918816,Unknown,Weak Passwords,AI-based Detection,58
+event,Man-in-the-Middle | India | Banking,global_cyber_threats_kaggle,India,2020,Man-in-the-Middle,Banking,59.67,747418,Insider,Unpatched Software,VPN,20
+event,Malware | Germany | Healthcare,global_cyber_threats_kaggle,Germany,2017,Malware,Healthcare,6.58,592988,Hacker Group,Unpatched Software,VPN,43
+event,Malware | France | Retail,global_cyber_threats_kaggle,France,2018,Malware,Retail,80.37,339119,Unknown,Unpatched Software,Encryption,29
+event,SQL Injection | Japan | Retail,global_cyber_threats_kaggle,Japan,2015,SQL Injection,Retail,70.88,43366,Unknown,Weak Passwords,AI-based Detection,43
+event,DDoS | UK | Government,global_cyber_threats_kaggle,UK,2024,DDoS,Government,68.83,60379,Hacker Group,Unpatched Software,Firewall,32
+event,Man-in-the-Middle | India | IT,global_cyber_threats_kaggle,India,2023,Man-in-the-Middle,IT,90.85,985267,Hacker Group,Unpatched Software,Firewall,48
+event,Phishing | UK | IT,global_cyber_threats_kaggle,UK,2015,Phishing,IT,85.58,17229,Hacker Group,Weak Passwords,AI-based Detection,30
+event,Phishing | Japan | Education,global_cyber_threats_kaggle,Japan,2020,Phishing,Education,49.17,218097,Unknown,Zero-day,VPN,32
+event,DDoS | Australia | Education,global_cyber_threats_kaggle,Australia,2019,DDoS,Education,54.63,22739,Insider,Unpatched Software,Firewall,44
+event,DDoS | Australia | IT,global_cyber_threats_kaggle,Australia,2019,DDoS,IT,58.3,76358,Nation-state,Weak Passwords,Encryption,58
+event,Malware | Russia | Banking,global_cyber_threats_kaggle,Russia,2022,Malware,Banking,39.62,850339,Hacker Group,Social Engineering,Firewall,50
+event,Phishing | USA | Healthcare,global_cyber_threats_kaggle,USA,2021,Phishing,Healthcare,0.92,260396,Hacker Group,Zero-day,Antivirus,16
+event,DDoS | Brazil | IT,global_cyber_threats_kaggle,Brazil,2023,DDoS,IT,84.19,390409,Insider,Zero-day,AI-based Detection,31
+event,Malware | USA | Retail,global_cyber_threats_kaggle,USA,2015,Malware,Retail,41.34,677462,Unknown,Unpatched Software,AI-based Detection,45
+event,Ransomware | China | Retail,global_cyber_threats_kaggle,China,2022,Ransomware,Retail,36.48,172607,Unknown,Zero-day,VPN,60
+event,DDoS | Australia | Banking,global_cyber_threats_kaggle,Australia,2020,DDoS,Banking,92.95,942890,Insider,Weak Passwords,Antivirus,19
+event,Malware | Russia | Education,global_cyber_threats_kaggle,Russia,2017,Malware,Education,63.33,185208,Unknown,Zero-day,Firewall,3
+event,Ransomware | Australia | Telecommunications,global_cyber_threats_kaggle,Australia,2015,Ransomware,Telecommunications,46.39,605536,Nation-state,Unpatched Software,VPN,61
+event,SQL Injection | Brazil | Healthcare,global_cyber_threats_kaggle,Brazil,2015,SQL Injection,Healthcare,3.73,445422,Unknown,Unpatched Software,AI-based Detection,70
+event,Man-in-the-Middle | Russia | Education,global_cyber_threats_kaggle,Russia,2024,Man-in-the-Middle,Education,75.95,758032,Insider,Social Engineering,Antivirus,30
+event,SQL Injection | Australia | Retail,global_cyber_threats_kaggle,Australia,2023,SQL Injection,Retail,78.57,805183,Unknown,Weak Passwords,VPN,37
+event,Ransomware | China | Education,global_cyber_threats_kaggle,China,2022,Ransomware,Education,85.72,637259,Unknown,Zero-day,VPN,57
+event,Malware | India | Government,global_cyber_threats_kaggle,India,2022,Malware,Government,27.09,979810,Insider,Weak Passwords,VPN,34
+event,SQL Injection | Japan | Banking,global_cyber_threats_kaggle,Japan,2015,SQL Injection,Banking,20.69,344789,Unknown,Zero-day,AI-based Detection,69
+event,SQL Injection | Germany | Government,global_cyber_threats_kaggle,Germany,2016,SQL Injection,Government,63.89,946613,Insider,Social Engineering,AI-based Detection,21
+event,DDoS | China | IT,global_cyber_threats_kaggle,China,2016,DDoS,IT,18.96,122866,Insider,Unpatched Software,VPN,46
+event,Malware | UK | IT,global_cyber_threats_kaggle,UK,2023,Malware,IT,82.38,386972,Insider,Unpatched Software,AI-based Detection,56
+event,SQL Injection | Brazil | Retail,global_cyber_threats_kaggle,Brazil,2016,SQL Injection,Retail,40.29,206598,Unknown,Zero-day,Encryption,45
+event,Malware | China | Retail,global_cyber_threats_kaggle,China,2015,Malware,Retail,73.45,701505,Hacker Group,Social Engineering,Antivirus,36
+event,Phishing | China | IT,global_cyber_threats_kaggle,China,2016,Phishing,IT,7.73,800480,Unknown,Zero-day,VPN,31
+event,Ransomware | Australia | Education,global_cyber_threats_kaggle,Australia,2023,Ransomware,Education,94.86,127127,Unknown,Social Engineering,Encryption,47
+event,Malware | Japan | IT,global_cyber_threats_kaggle,Japan,2022,Malware,IT,71.15,840225,Unknown,Zero-day,Encryption,70
+event,SQL Injection | Brazil | Telecommunications,global_cyber_threats_kaggle,Brazil,2016,SQL Injection,Telecommunications,73.76,393189,Unknown,Zero-day,Antivirus,37
+event,Phishing | Australia | Education,global_cyber_threats_kaggle,Australia,2019,Phishing,Education,10.87,812343,Insider,Social Engineering,Antivirus,16
+event,Malware | Japan | Healthcare,global_cyber_threats_kaggle,Japan,2015,Malware,Healthcare,77.01,182338,Unknown,Social Engineering,Firewall,72
+event,Malware | Brazil | Healthcare,global_cyber_threats_kaggle,Brazil,2016,Malware,Healthcare,83.88,155059,Unknown,Unpatched Software,Antivirus,29
+event,Malware | UK | Retail,global_cyber_threats_kaggle,UK,2018,Malware,Retail,73.18,404060,Unknown,Weak Passwords,Antivirus,32
+event,DDoS | Russia | Telecommunications,global_cyber_threats_kaggle,Russia,2018,DDoS,Telecommunications,4.08,502842,Unknown,Zero-day,VPN,15
+event,Malware | China | Education,global_cyber_threats_kaggle,China,2022,Malware,Education,96.72,194617,Insider,Social Engineering,Antivirus,31
+event,DDoS | Russia | IT,global_cyber_threats_kaggle,Russia,2018,DDoS,IT,5.18,826924,Insider,Social Engineering,VPN,35
+event,Man-in-the-Middle | Russia | IT,global_cyber_threats_kaggle,Russia,2020,Man-in-the-Middle,IT,14.68,12585,Unknown,Zero-day,Antivirus,30
+event,SQL Injection | Japan | Banking,global_cyber_threats_kaggle,Japan,2024,SQL Injection,Banking,67.37,521384,Unknown,Social Engineering,Antivirus,32
+event,DDoS | France | IT,global_cyber_threats_kaggle,France,2024,DDoS,IT,48.01,922258,Unknown,Social Engineering,Encryption,64
+event,Malware | Brazil | Education,global_cyber_threats_kaggle,Brazil,2021,Malware,Education,74.37,298836,Hacker Group,Social Engineering,Encryption,29
+event,Man-in-the-Middle | China | Education,global_cyber_threats_kaggle,China,2020,Man-in-the-Middle,Education,1.05,255393,Unknown,Unpatched Software,Encryption,71
+event,Phishing | France | IT,global_cyber_threats_kaggle,France,2021,Phishing,IT,76.02,573328,Insider,Zero-day,AI-based Detection,10
+event,DDoS | Japan | Education,global_cyber_threats_kaggle,Japan,2020,DDoS,Education,39.33,267631,Hacker Group,Zero-day,AI-based Detection,12
+event,SQL Injection | Japan | Telecommunications,global_cyber_threats_kaggle,Japan,2021,SQL Injection,Telecommunications,66.23,164032,Unknown,Social Engineering,Firewall,5
+event,SQL Injection | Australia | Retail,global_cyber_threats_kaggle,Australia,2018,SQL Injection,Retail,51.46,287089,Nation-state,Weak Passwords,Encryption,8
+event,SQL Injection | Brazil | Retail,global_cyber_threats_kaggle,Brazil,2023,SQL Injection,Retail,56.76,774426,Hacker Group,Social Engineering,AI-based Detection,21
+event,Phishing | China | Retail,global_cyber_threats_kaggle,China,2021,Phishing,Retail,41.97,617987,Insider,Social Engineering,Antivirus,23
+event,SQL Injection | Australia | Retail,global_cyber_threats_kaggle,Australia,2015,SQL Injection,Retail,89.77,804658,Nation-state,Unpatched Software,AI-based Detection,23
+event,SQL Injection | UK | Telecommunications,global_cyber_threats_kaggle,UK,2024,SQL Injection,Telecommunications,54.1,715395,Unknown,Social Engineering,VPN,60
+event,Malware | China | Government,global_cyber_threats_kaggle,China,2024,Malware,Government,1.17,281616,Nation-state,Unpatched Software,Encryption,6
+event,DDoS | India | Healthcare,global_cyber_threats_kaggle,India,2015,DDoS,Healthcare,10.94,600279,Insider,Unpatched Software,AI-based Detection,16
+event,Ransomware | France | Healthcare,global_cyber_threats_kaggle,France,2020,Ransomware,Healthcare,3.27,178268,Nation-state,Unpatched Software,Antivirus,2
+event,SQL Injection | China | Telecommunications,global_cyber_threats_kaggle,China,2015,SQL Injection,Telecommunications,75.91,605020,Insider,Unpatched Software,Antivirus,43
+event,Phishing | Germany | Healthcare,global_cyber_threats_kaggle,Germany,2017,Phishing,Healthcare,53.57,287762,Insider,Weak Passwords,Encryption,13
+event,Ransomware | China | IT,global_cyber_threats_kaggle,China,2019,Ransomware,IT,68.02,175038,Hacker Group,Weak Passwords,VPN,67
+event,Malware | Australia | Government,global_cyber_threats_kaggle,Australia,2019,Malware,Government,21.72,984411,Insider,Unpatched Software,Antivirus,17
+event,Man-in-the-Middle | Japan | Telecommunications,global_cyber_threats_kaggle,Japan,2019,Man-in-the-Middle,Telecommunications,89.5,163110,Nation-state,Zero-day,Encryption,35
+event,Phishing | Russia | IT,global_cyber_threats_kaggle,Russia,2017,Phishing,IT,53.07,388154,Nation-state,Zero-day,AI-based Detection,29
+event,Malware | Japan | Telecommunications,global_cyber_threats_kaggle,Japan,2024,Malware,Telecommunications,42.79,483399,Insider,Zero-day,Antivirus,50
+event,Ransomware | India | IT,global_cyber_threats_kaggle,India,2024,Ransomware,IT,88.23,526308,Insider,Unpatched Software,Antivirus,23
+event,DDoS | Russia | Banking,global_cyber_threats_kaggle,Russia,2020,DDoS,Banking,33.99,851863,Insider,Weak Passwords,Firewall,25
+event,Malware | Japan | Telecommunications,global_cyber_threats_kaggle,Japan,2019,Malware,Telecommunications,5.88,235399,Unknown,Social Engineering,Antivirus,21
+event,SQL Injection | Russia | Healthcare,global_cyber_threats_kaggle,Russia,2021,SQL Injection,Healthcare,48.71,861410,Unknown,Social Engineering,VPN,7
+event,SQL Injection | France | IT,global_cyber_threats_kaggle,France,2018,SQL Injection,IT,63.56,3324,Unknown,Zero-day,Encryption,65
+event,Man-in-the-Middle | Russia | Banking,global_cyber_threats_kaggle,Russia,2019,Man-in-the-Middle,Banking,26.02,565292,Insider,Unpatched Software,Antivirus,27
+event,Malware | Australia | Banking,global_cyber_threats_kaggle,Australia,2022,Malware,Banking,74.77,151599,Insider,Zero-day,Encryption,18
+event,Man-in-the-Middle | USA | Retail,global_cyber_threats_kaggle,USA,2016,Man-in-the-Middle,Retail,23.35,952463,Nation-state,Unpatched Software,Antivirus,26
+event,SQL Injection | China | Telecommunications,global_cyber_threats_kaggle,China,2020,SQL Injection,Telecommunications,70.02,688312,Nation-state,Unpatched Software,VPN,48
+event,Man-in-the-Middle | France | IT,global_cyber_threats_kaggle,France,2016,Man-in-the-Middle,IT,62.08,801177,Nation-state,Social Engineering,Encryption,11
+event,SQL Injection | USA | Telecommunications,global_cyber_threats_kaggle,USA,2021,SQL Injection,Telecommunications,89.93,982269,Insider,Unpatched Software,Antivirus,51
+event,Phishing | Australia | Telecommunications,global_cyber_threats_kaggle,Australia,2015,Phishing,Telecommunications,89.41,488342,Hacker Group,Unpatched Software,Firewall,23
+event,Malware | China | IT,global_cyber_threats_kaggle,China,2023,Malware,IT,43.51,684108,Unknown,Weak Passwords,Firewall,24
+event,Ransomware | China | Telecommunications,global_cyber_threats_kaggle,China,2024,Ransomware,Telecommunications,67.47,54722,Nation-state,Social Engineering,Encryption,13
+event,DDoS | Australia | Banking,global_cyber_threats_kaggle,Australia,2017,DDoS,Banking,62.81,810106,Hacker Group,Weak Passwords,Encryption,66
+event,Phishing | India | Retail,global_cyber_threats_kaggle,India,2018,Phishing,Retail,14.46,743107,Hacker Group,Social Engineering,VPN,49
+event,Ransomware | Russia | Banking,global_cyber_threats_kaggle,Russia,2023,Ransomware,Banking,54.09,514319,Hacker Group,Zero-day,Firewall,37
+event,Ransomware | China | Telecommunications,global_cyber_threats_kaggle,China,2022,Ransomware,Telecommunications,16.16,236284,Unknown,Social Engineering,Antivirus,38
+event,Man-in-the-Middle | Germany | IT,global_cyber_threats_kaggle,Germany,2021,Man-in-the-Middle,IT,90.57,254634,Hacker Group,Social Engineering,AI-based Detection,5
+event,Ransomware | China | Education,global_cyber_threats_kaggle,China,2023,Ransomware,Education,45.88,164890,Unknown,Weak Passwords,AI-based Detection,20
+event,Phishing | France | IT,global_cyber_threats_kaggle,France,2023,Phishing,IT,15.49,138639,Hacker Group,Unpatched Software,VPN,14
+event,Ransomware | China | Healthcare,global_cyber_threats_kaggle,China,2022,Ransomware,Healthcare,71.36,712697,Insider,Unpatched Software,AI-based Detection,39
+event,Phishing | Germany | Banking,global_cyber_threats_kaggle,Germany,2015,Phishing,Banking,58.78,861637,Unknown,Social Engineering,VPN,15
+event,SQL Injection | Australia | Telecommunications,global_cyber_threats_kaggle,Australia,2019,SQL Injection,Telecommunications,86.79,293647,Nation-state,Social Engineering,AI-based Detection,37
+event,DDoS | Russia | Retail,global_cyber_threats_kaggle,Russia,2015,DDoS,Retail,69.61,26321,Nation-state,Zero-day,Encryption,11
+event,Malware | France | Telecommunications,global_cyber_threats_kaggle,France,2020,Malware,Telecommunications,93.88,69492,Hacker Group,Social Engineering,Encryption,29
+event,SQL Injection | Australia | IT,global_cyber_threats_kaggle,Australia,2024,SQL Injection,IT,98.31,694333,Insider,Unpatched Software,VPN,48
+event,Man-in-the-Middle | Japan | Banking,global_cyber_threats_kaggle,Japan,2017,Man-in-the-Middle,Banking,79.68,712646,Nation-state,Unpatched Software,AI-based Detection,50
+event,SQL Injection | India | Healthcare,global_cyber_threats_kaggle,India,2016,SQL Injection,Healthcare,33.11,830670,Unknown,Social Engineering,Antivirus,11
+event,SQL Injection | UK | Telecommunications,global_cyber_threats_kaggle,UK,2023,SQL Injection,Telecommunications,30.19,833840,Insider,Unpatched Software,Antivirus,6
+event,Malware | India | Government,global_cyber_threats_kaggle,India,2022,Malware,Government,84.15,849745,Hacker Group,Social Engineering,Antivirus,51
+event,SQL Injection | Brazil | Government,global_cyber_threats_kaggle,Brazil,2019,SQL Injection,Government,24.93,381105,Unknown,Weak Passwords,Encryption,3
+event,DDoS | India | Telecommunications,global_cyber_threats_kaggle,India,2020,DDoS,Telecommunications,18.18,208313,Hacker Group,Weak Passwords,Encryption,5
+event,Malware | France | Healthcare,global_cyber_threats_kaggle,France,2022,Malware,Healthcare,20.33,794906,Unknown,Weak Passwords,AI-based Detection,36
+event,Man-in-the-Middle | Brazil | Telecommunications,global_cyber_threats_kaggle,Brazil,2017,Man-in-the-Middle,Telecommunications,43.71,57237,Unknown,Unpatched Software,Firewall,52
+event,Man-in-the-Middle | UK | Banking,global_cyber_threats_kaggle,UK,2015,Man-in-the-Middle,Banking,64.88,976213,Unknown,Social Engineering,Firewall,28
+event,Malware | India | Healthcare,global_cyber_threats_kaggle,India,2023,Malware,Healthcare,71.94,652957,Insider,Weak Passwords,Encryption,65
+event,SQL Injection | Australia | Retail,global_cyber_threats_kaggle,Australia,2024,SQL Injection,Retail,66.49,709125,Hacker Group,Weak Passwords,AI-based Detection,37
+event,Malware | Germany | Banking,global_cyber_threats_kaggle,Germany,2015,Malware,Banking,56.13,526658,Nation-state,Weak Passwords,VPN,38
+event,Malware | USA | Government,global_cyber_threats_kaggle,USA,2018,Malware,Government,70.53,363432,Hacker Group,Zero-day,AI-based Detection,40
+event,Man-in-the-Middle | France | Retail,global_cyber_threats_kaggle,France,2023,Man-in-the-Middle,Retail,88.65,427067,Hacker Group,Unpatched Software,Antivirus,42
+event,Man-in-the-Middle | Russia | IT,global_cyber_threats_kaggle,Russia,2022,Man-in-the-Middle,IT,34.57,46493,Insider,Unpatched Software,Encryption,62
+event,Malware | Brazil | Healthcare,global_cyber_threats_kaggle,Brazil,2015,Malware,Healthcare,88.08,905770,Nation-state,Zero-day,VPN,9
+event,DDoS | Russia | Healthcare,global_cyber_threats_kaggle,Russia,2021,DDoS,Healthcare,11.38,334528,Insider,Weak Passwords,VPN,5
+event,DDoS | Germany | Education,global_cyber_threats_kaggle,Germany,2017,DDoS,Education,98.61,992029,Nation-state,Unpatched Software,VPN,26
+event,Ransomware | USA | Government,global_cyber_threats_kaggle,USA,2023,Ransomware,Government,93.34,999635,Nation-state,Weak Passwords,Firewall,24
+event,Phishing | Japan | Education,global_cyber_threats_kaggle,Japan,2023,Phishing,Education,68.28,744595,Insider,Zero-day,Antivirus,44
+event,Man-in-the-Middle | USA | Government,global_cyber_threats_kaggle,USA,2018,Man-in-the-Middle,Government,51.41,491008,Hacker Group,Weak Passwords,Encryption,50
+event,Phishing | China | Education,global_cyber_threats_kaggle,China,2019,Phishing,Education,80.53,773169,Hacker Group,Unpatched Software,VPN,63
+event,SQL Injection | Russia | Education,global_cyber_threats_kaggle,Russia,2015,SQL Injection,Education,23.49,642834,Unknown,Weak Passwords,Antivirus,34
+event,Phishing | UK | Retail,global_cyber_threats_kaggle,UK,2022,Phishing,Retail,49.08,445458,Hacker Group,Unpatched Software,Antivirus,36
+event,DDoS | China | Education,global_cyber_threats_kaggle,China,2022,DDoS,Education,18.49,20680,Nation-state,Social Engineering,Firewall,29
+event,SQL Injection | India | Government,global_cyber_threats_kaggle,India,2018,SQL Injection,Government,80.0,147384,Unknown,Zero-day,Firewall,54
+event,Phishing | Germany | Banking,global_cyber_threats_kaggle,Germany,2022,Phishing,Banking,31.73,397919,Nation-state,Social Engineering,Encryption,22
+event,SQL Injection | Australia | IT,global_cyber_threats_kaggle,Australia,2018,SQL Injection,IT,19.14,171977,Unknown,Zero-day,Antivirus,44
+event,Man-in-the-Middle | China | Telecommunications,global_cyber_threats_kaggle,China,2021,Man-in-the-Middle,Telecommunications,66.61,596341,Insider,Weak Passwords,AI-based Detection,9
+event,Ransomware | Russia | Retail,global_cyber_threats_kaggle,Russia,2015,Ransomware,Retail,84.08,71334,Unknown,Unpatched Software,AI-based Detection,26
+event,Malware | Germany | IT,global_cyber_threats_kaggle,Germany,2024,Malware,IT,51.66,570159,Hacker Group,Unpatched Software,Antivirus,18
+event,Phishing | Australia | Education,global_cyber_threats_kaggle,Australia,2018,Phishing,Education,82.18,943662,Unknown,Weak Passwords,Antivirus,47
+event,DDoS | Russia | Retail,global_cyber_threats_kaggle,Russia,2021,DDoS,Retail,37.47,476758,Hacker Group,Unpatched Software,AI-based Detection,19
+event,Phishing | UK | Education,global_cyber_threats_kaggle,UK,2022,Phishing,Education,36.15,375734,Nation-state,Weak Passwords,AI-based Detection,31
+event,Malware | China | Healthcare,global_cyber_threats_kaggle,China,2019,Malware,Healthcare,29.61,761390,Insider,Weak Passwords,Antivirus,7
+event,Malware | France | Education,global_cyber_threats_kaggle,France,2022,Malware,Education,13.06,759625,Insider,Social Engineering,Encryption,14
+event,Phishing | China | Healthcare,global_cyber_threats_kaggle,China,2018,Phishing,Healthcare,42.93,596628,Hacker Group,Unpatched Software,Antivirus,60
+event,DDoS | China | Telecommunications,global_cyber_threats_kaggle,China,2021,DDoS,Telecommunications,10.2,950257,Nation-state,Weak Passwords,AI-based Detection,61
+event,Ransomware | China | Government,global_cyber_threats_kaggle,China,2021,Ransomware,Government,5.96,92237,Nation-state,Weak Passwords,AI-based Detection,47
+event,DDoS | India | Retail,global_cyber_threats_kaggle,India,2017,DDoS,Retail,82.17,593329,Hacker Group,Unpatched Software,AI-based Detection,62
+event,Man-in-the-Middle | Japan | IT,global_cyber_threats_kaggle,Japan,2024,Man-in-the-Middle,IT,63.57,358626,Unknown,Weak Passwords,VPN,26
+event,DDoS | Germany | Telecommunications,global_cyber_threats_kaggle,Germany,2022,DDoS,Telecommunications,20.55,239313,Nation-state,Social Engineering,AI-based Detection,6
+event,DDoS | Brazil | Banking,global_cyber_threats_kaggle,Brazil,2015,DDoS,Banking,18.87,976838,Unknown,Weak Passwords,Firewall,65
+event,Ransomware | Brazil | Telecommunications,global_cyber_threats_kaggle,Brazil,2019,Ransomware,Telecommunications,23.63,581616,Insider,Social Engineering,Encryption,1
+event,Ransomware | India | Education,global_cyber_threats_kaggle,India,2015,Ransomware,Education,96.03,898251,Hacker Group,Weak Passwords,Antivirus,70
+event,Phishing | India | Retail,global_cyber_threats_kaggle,India,2024,Phishing,Retail,92.48,32067,Insider,Unpatched Software,Antivirus,19
+event,SQL Injection | France | Banking,global_cyber_threats_kaggle,France,2023,SQL Injection,Banking,46.58,659062,Unknown,Unpatched Software,Antivirus,42
+event,Malware | Australia | Banking,global_cyber_threats_kaggle,Australia,2017,Malware,Banking,25.76,801821,Unknown,Weak Passwords,AI-based Detection,18
+event,Man-in-the-Middle | Germany | Government,global_cyber_threats_kaggle,Germany,2023,Man-in-the-Middle,Government,0.61,200862,Insider,Social Engineering,Encryption,13
+event,SQL Injection | Germany | IT,global_cyber_threats_kaggle,Germany,2022,SQL Injection,IT,48.0,876383,Insider,Zero-day,Encryption,72
+event,DDoS | France | Government,global_cyber_threats_kaggle,France,2016,DDoS,Government,82.49,351330,Nation-state,Weak Passwords,VPN,57
+event,Phishing | Japan | Government,global_cyber_threats_kaggle,Japan,2018,Phishing,Government,32.93,774050,Hacker Group,Social Engineering,Firewall,40
+event,Phishing | Brazil | Healthcare,global_cyber_threats_kaggle,Brazil,2015,Phishing,Healthcare,84.83,794914,Insider,Social Engineering,Firewall,34
+event,SQL Injection | Japan | Government,global_cyber_threats_kaggle,Japan,2018,SQL Injection,Government,20.36,876850,Insider,Weak Passwords,AI-based Detection,8
+event,Malware | Russia | Healthcare,global_cyber_threats_kaggle,Russia,2018,Malware,Healthcare,40.66,90640,Unknown,Social Engineering,Encryption,56
+event,Phishing | China | Government,global_cyber_threats_kaggle,China,2016,Phishing,Government,37.62,465317,Insider,Social Engineering,Firewall,20
+event,SQL Injection | Germany | Education,global_cyber_threats_kaggle,Germany,2021,SQL Injection,Education,55.5,693497,Nation-state,Unpatched Software,Antivirus,56
+event,Man-in-the-Middle | USA | Telecommunications,global_cyber_threats_kaggle,USA,2021,Man-in-the-Middle,Telecommunications,83.88,980367,Nation-state,Unpatched Software,Firewall,3
+event,DDoS | Australia | Retail,global_cyber_threats_kaggle,Australia,2021,DDoS,Retail,20.39,342951,Nation-state,Zero-day,Antivirus,72
+event,DDoS | UK | Healthcare,global_cyber_threats_kaggle,UK,2017,DDoS,Healthcare,54.83,966668,Hacker Group,Weak Passwords,AI-based Detection,15
+event,Malware | UK | IT,global_cyber_threats_kaggle,UK,2018,Malware,IT,73.27,210024,Hacker Group,Weak Passwords,Antivirus,20
+event,Malware | Russia | Education,global_cyber_threats_kaggle,Russia,2021,Malware,Education,0.54,869574,Unknown,Unpatched Software,Antivirus,16
+event,Man-in-the-Middle | India | IT,global_cyber_threats_kaggle,India,2023,Man-in-the-Middle,IT,58.9,24387,Hacker Group,Unpatched Software,Encryption,29
+event,SQL Injection | UK | Retail,global_cyber_threats_kaggle,UK,2020,SQL Injection,Retail,69.91,354637,Insider,Social Engineering,VPN,63
+event,Man-in-the-Middle | China | Government,global_cyber_threats_kaggle,China,2024,Man-in-the-Middle,Government,56.26,196531,Hacker Group,Zero-day,Firewall,45
+event,Malware | Russia | IT,global_cyber_threats_kaggle,Russia,2023,Malware,IT,47.22,404004,Nation-state,Social Engineering,Encryption,58
+event,Man-in-the-Middle | Japan | IT,global_cyber_threats_kaggle,Japan,2023,Man-in-the-Middle,IT,26.65,220769,Unknown,Zero-day,VPN,71
+event,Ransomware | France | Telecommunications,global_cyber_threats_kaggle,France,2017,Ransomware,Telecommunications,66.36,180698,Hacker Group,Zero-day,Encryption,53
+event,Ransomware | Brazil | IT,global_cyber_threats_kaggle,Brazil,2024,Ransomware,IT,71.55,902924,Unknown,Social Engineering,Encryption,12
+event,DDoS | France | Education,global_cyber_threats_kaggle,France,2019,DDoS,Education,66.65,47104,Insider,Social Engineering,VPN,5
+event,Ransomware | Germany | Healthcare,global_cyber_threats_kaggle,Germany,2022,Ransomware,Healthcare,61.99,496292,Nation-state,Zero-day,AI-based Detection,21
+event,Man-in-the-Middle | Russia | Education,global_cyber_threats_kaggle,Russia,2017,Man-in-the-Middle,Education,83.43,313631,Nation-state,Weak Passwords,Antivirus,16
+event,Man-in-the-Middle | USA | Retail,global_cyber_threats_kaggle,USA,2023,Man-in-the-Middle,Retail,81.16,691638,Unknown,Zero-day,Antivirus,17
+event,SQL Injection | UK | Telecommunications,global_cyber_threats_kaggle,UK,2018,SQL Injection,Telecommunications,80.96,583514,Hacker Group,Zero-day,VPN,54
+event,Phishing | Germany | Government,global_cyber_threats_kaggle,Germany,2024,Phishing,Government,90.21,510657,Nation-state,Social Engineering,VPN,62
+event,DDoS | France | Healthcare,global_cyber_threats_kaggle,France,2017,DDoS,Healthcare,5.07,65117,Unknown,Social Engineering,Firewall,3
+event,Malware | Brazil | Government,global_cyber_threats_kaggle,Brazil,2019,Malware,Government,4.95,281096,Nation-state,Zero-day,AI-based Detection,2
+event,Phishing | UK | Banking,global_cyber_threats_kaggle,UK,2015,Phishing,Banking,39.12,893284,Unknown,Unpatched Software,AI-based Detection,21
+event,Man-in-the-Middle | Brazil | Education,global_cyber_threats_kaggle,Brazil,2020,Man-in-the-Middle,Education,71.35,154966,Hacker Group,Zero-day,Antivirus,19
+event,DDoS | Russia | Banking,global_cyber_threats_kaggle,Russia,2016,DDoS,Banking,87.62,922456,Insider,Zero-day,VPN,67
+event,SQL Injection | India | Government,global_cyber_threats_kaggle,India,2017,SQL Injection,Government,20.21,421023,Insider,Unpatched Software,Encryption,72
+event,Phishing | Japan | Telecommunications,global_cyber_threats_kaggle,Japan,2022,Phishing,Telecommunications,33.54,55209,Nation-state,Unpatched Software,VPN,11
+event,Ransomware | UK | Government,global_cyber_threats_kaggle,UK,2016,Ransomware,Government,83.67,701152,Nation-state,Social Engineering,Firewall,53
+event,Phishing | France | Government,global_cyber_threats_kaggle,France,2015,Phishing,Government,41.88,913027,Insider,Unpatched Software,Antivirus,68
+event,DDoS | Germany | IT,global_cyber_threats_kaggle,Germany,2015,DDoS,IT,91.79,846200,Unknown,Social Engineering,AI-based Detection,26
+event,Phishing | UK | Retail,global_cyber_threats_kaggle,UK,2023,Phishing,Retail,33.06,18579,Unknown,Social Engineering,VPN,13
+event,DDoS | Germany | IT,global_cyber_threats_kaggle,Germany,2021,DDoS,IT,73.5,806210,Unknown,Weak Passwords,Antivirus,5
+event,DDoS | Australia | Government,global_cyber_threats_kaggle,Australia,2017,DDoS,Government,82.39,646824,Hacker Group,Zero-day,AI-based Detection,2
+event,Phishing | Russia | Education,global_cyber_threats_kaggle,Russia,2022,Phishing,Education,33.49,68371,Nation-state,Unpatched Software,Firewall,57
+event,Malware | Australia | Telecommunications,global_cyber_threats_kaggle,Australia,2021,Malware,Telecommunications,84.68,708291,Hacker Group,Zero-day,AI-based Detection,54
+event,SQL Injection | UK | Healthcare,global_cyber_threats_kaggle,UK,2020,SQL Injection,Healthcare,67.9,2233,Unknown,Social Engineering,Antivirus,45
+event,Man-in-the-Middle | India | Government,global_cyber_threats_kaggle,India,2017,Man-in-the-Middle,Government,69.69,713419,Hacker Group,Unpatched Software,AI-based Detection,70
+event,Malware | Russia | Education,global_cyber_threats_kaggle,Russia,2024,Malware,Education,55.15,913591,Hacker Group,Zero-day,AI-based Detection,51
+event,SQL Injection | Russia | Government,global_cyber_threats_kaggle,Russia,2024,SQL Injection,Government,41.65,674211,Hacker Group,Weak Passwords,Firewall,54
+event,Malware | Japan | Education,global_cyber_threats_kaggle,Japan,2022,Malware,Education,97.32,742866,Nation-state,Social Engineering,Encryption,61
+event,SQL Injection | Germany | IT,global_cyber_threats_kaggle,Germany,2022,SQL Injection,IT,68.63,294981,Unknown,Zero-day,AI-based Detection,3
+event,Phishing | Brazil | Education,global_cyber_threats_kaggle,Brazil,2022,Phishing,Education,80.99,345577,Insider,Unpatched Software,Encryption,4
+event,Malware | Japan | Retail,global_cyber_threats_kaggle,Japan,2021,Malware,Retail,30.53,333238,Hacker Group,Social Engineering,Firewall,20
+event,Man-in-the-Middle | China | Telecommunications,global_cyber_threats_kaggle,China,2023,Man-in-the-Middle,Telecommunications,28.82,446243,Unknown,Zero-day,Firewall,66
+event,Phishing | Germany | Government,global_cyber_threats_kaggle,Germany,2024,Phishing,Government,19.52,50054,Insider,Unpatched Software,Antivirus,24
+event,SQL Injection | Germany | Education,global_cyber_threats_kaggle,Germany,2016,SQL Injection,Education,61.78,387500,Nation-state,Weak Passwords,AI-based Detection,30
+event,Man-in-the-Middle | Russia | Banking,global_cyber_threats_kaggle,Russia,2020,Man-in-the-Middle,Banking,54.03,110260,Unknown,Weak Passwords,VPN,66
+event,Man-in-the-Middle | Japan | Retail,global_cyber_threats_kaggle,Japan,2016,Man-in-the-Middle,Retail,58.77,172346,Nation-state,Social Engineering,AI-based Detection,51
+event,Phishing | China | Retail,global_cyber_threats_kaggle,China,2017,Phishing,Retail,45.83,395251,Unknown,Unpatched Software,Encryption,33
+event,Malware | Japan | Banking,global_cyber_threats_kaggle,Japan,2020,Malware,Banking,15.73,762662,Hacker Group,Zero-day,Firewall,56
+event,SQL Injection | UK | IT,global_cyber_threats_kaggle,UK,2022,SQL Injection,IT,61.97,627852,Nation-state,Unpatched Software,VPN,23
+event,Ransomware | Germany | Government,global_cyber_threats_kaggle,Germany,2019,Ransomware,Government,99.3,257068,Hacker Group,Social Engineering,AI-based Detection,17
+event,Phishing | India | Telecommunications,global_cyber_threats_kaggle,India,2023,Phishing,Telecommunications,11.72,512291,Insider,Zero-day,AI-based Detection,51
+event,Ransomware | France | Banking,global_cyber_threats_kaggle,France,2024,Ransomware,Banking,97.53,759522,Unknown,Weak Passwords,VPN,39
+event,DDoS | Japan | Retail,global_cyber_threats_kaggle,Japan,2015,DDoS,Retail,11.69,680720,Nation-state,Zero-day,Encryption,2
+event,DDoS | Australia | Retail,global_cyber_threats_kaggle,Australia,2018,DDoS,Retail,40.0,152435,Unknown,Weak Passwords,Firewall,26
+event,Malware | Germany | Government,global_cyber_threats_kaggle,Germany,2024,Malware,Government,46.25,578427,Hacker Group,Weak Passwords,Encryption,16
+event,DDoS | Brazil | Telecommunications,global_cyber_threats_kaggle,Brazil,2022,DDoS,Telecommunications,79.5,789067,Hacker Group,Unpatched Software,Firewall,63
+event,Phishing | France | Healthcare,global_cyber_threats_kaggle,France,2022,Phishing,Healthcare,85.91,44837,Unknown,Zero-day,AI-based Detection,18
+event,Ransomware | France | Education,global_cyber_threats_kaggle,France,2020,Ransomware,Education,47.32,848222,Insider,Unpatched Software,VPN,16
+event,SQL Injection | Germany | Healthcare,global_cyber_threats_kaggle,Germany,2023,SQL Injection,Healthcare,45.85,428415,Hacker Group,Zero-day,Antivirus,69
+event,Man-in-the-Middle | India | Healthcare,global_cyber_threats_kaggle,India,2017,Man-in-the-Middle,Healthcare,91.4,621971,Nation-state,Weak Passwords,AI-based Detection,49
+event,DDoS | UK | IT,global_cyber_threats_kaggle,UK,2023,DDoS,IT,52.75,638329,Hacker Group,Social Engineering,Firewall,11
+event,Ransomware | India | Healthcare,global_cyber_threats_kaggle,India,2020,Ransomware,Healthcare,79.48,461093,Hacker Group,Zero-day,Firewall,42
+event,Man-in-the-Middle | USA | Telecommunications,global_cyber_threats_kaggle,USA,2019,Man-in-the-Middle,Telecommunications,17.21,896828,Unknown,Weak Passwords,Firewall,33
+event,Phishing | France | Government,global_cyber_threats_kaggle,France,2024,Phishing,Government,5.8,508649,Hacker Group,Unpatched Software,Firewall,66
+event,SQL Injection | India | IT,global_cyber_threats_kaggle,India,2015,SQL Injection,IT,42.99,85255,Unknown,Unpatched Software,Encryption,61
+event,Man-in-the-Middle | Russia | IT,global_cyber_threats_kaggle,Russia,2024,Man-in-the-Middle,IT,67.61,242847,Unknown,Unpatched Software,VPN,37
+event,Phishing | France | Retail,global_cyber_threats_kaggle,France,2021,Phishing,Retail,31.52,380086,Nation-state,Social Engineering,Encryption,65
+event,SQL Injection | Germany | Healthcare,global_cyber_threats_kaggle,Germany,2020,SQL Injection,Healthcare,62.61,205015,Nation-state,Unpatched Software,AI-based Detection,57
+event,Malware | Russia | Government,global_cyber_threats_kaggle,Russia,2024,Malware,Government,49.51,872411,Hacker Group,Zero-day,Firewall,5
+event,Malware | USA | Retail,global_cyber_threats_kaggle,USA,2016,Malware,Retail,41.11,848855,Unknown,Unpatched Software,VPN,37
+event,SQL Injection | Japan | Education,global_cyber_threats_kaggle,Japan,2018,SQL Injection,Education,11.28,433618,Hacker Group,Social Engineering,Antivirus,59
+event,Ransomware | Russia | Banking,global_cyber_threats_kaggle,Russia,2019,Ransomware,Banking,28.14,594170,Nation-state,Social Engineering,AI-based Detection,53
+event,Ransomware | USA | Banking,global_cyber_threats_kaggle,USA,2019,Ransomware,Banking,47.25,451510,Hacker Group,Zero-day,VPN,45
+event,SQL Injection | Russia | Banking,global_cyber_threats_kaggle,Russia,2019,SQL Injection,Banking,59.78,681856,Insider,Zero-day,VPN,52
+event,Man-in-the-Middle | UK | Government,global_cyber_threats_kaggle,UK,2017,Man-in-the-Middle,Government,48.9,177154,Unknown,Zero-day,Antivirus,68
+event,Man-in-the-Middle | UK | Education,global_cyber_threats_kaggle,UK,2019,Man-in-the-Middle,Education,29.92,937987,Hacker Group,Weak Passwords,VPN,45
+event,Phishing | Brazil | Retail,global_cyber_threats_kaggle,Brazil,2024,Phishing,Retail,88.47,842945,Hacker Group,Weak Passwords,Firewall,67
+event,DDoS | Brazil | Retail,global_cyber_threats_kaggle,Brazil,2022,DDoS,Retail,15.16,157034,Nation-state,Social Engineering,AI-based Detection,69
+event,SQL Injection | Brazil | IT,global_cyber_threats_kaggle,Brazil,2021,SQL Injection,IT,34.32,673923,Hacker Group,Unpatched Software,Encryption,3
+event,Phishing | Australia | Education,global_cyber_threats_kaggle,Australia,2022,Phishing,Education,17.32,178951,Nation-state,Weak Passwords,Antivirus,26
+event,Phishing | India | Education,global_cyber_threats_kaggle,India,2023,Phishing,Education,9.95,317488,Insider,Social Engineering,VPN,46
+event,Ransomware | Japan | Retail,global_cyber_threats_kaggle,Japan,2018,Ransomware,Retail,48.0,187730,Nation-state,Weak Passwords,AI-based Detection,26
+event,SQL Injection | Brazil | Telecommunications,global_cyber_threats_kaggle,Brazil,2017,SQL Injection,Telecommunications,24.05,446378,Insider,Unpatched Software,Antivirus,59
+event,Man-in-the-Middle | India | Telecommunications,global_cyber_threats_kaggle,India,2022,Man-in-the-Middle,Telecommunications,73.24,943689,Insider,Zero-day,Firewall,32
+event,DDoS | Germany | Telecommunications,global_cyber_threats_kaggle,Germany,2023,DDoS,Telecommunications,51.49,642699,Unknown,Social Engineering,Firewall,51
+event,Phishing | Australia | IT,global_cyber_threats_kaggle,Australia,2016,Phishing,IT,55.18,66776,Unknown,Zero-day,Encryption,29
+event,Phishing | UK | Retail,global_cyber_threats_kaggle,UK,2016,Phishing,Retail,85.89,714670,Hacker Group,Weak Passwords,VPN,32
+event,Malware | China | Government,global_cyber_threats_kaggle,China,2016,Malware,Government,91.69,885843,Insider,Unpatched Software,AI-based Detection,46
+event,Ransomware | Brazil | Education,global_cyber_threats_kaggle,Brazil,2024,Ransomware,Education,80.1,489369,Nation-state,Unpatched Software,Encryption,41
+event,DDoS | Russia | Banking,global_cyber_threats_kaggle,Russia,2021,DDoS,Banking,45.6,759356,Insider,Social Engineering,VPN,1
+event,DDoS | China | Banking,global_cyber_threats_kaggle,China,2024,DDoS,Banking,99.99,755185,Unknown,Weak Passwords,Encryption,20
+event,DDoS | France | Banking,global_cyber_threats_kaggle,France,2022,DDoS,Banking,51.33,970775,Insider,Unpatched Software,AI-based Detection,21
+event,DDoS | Germany | Banking,global_cyber_threats_kaggle,Germany,2021,DDoS,Banking,91.24,8787,Hacker Group,Unpatched Software,Encryption,55
+event,DDoS | France | Healthcare,global_cyber_threats_kaggle,France,2022,DDoS,Healthcare,6.48,727601,Insider,Social Engineering,Encryption,50
+event,SQL Injection | Japan | Education,global_cyber_threats_kaggle,Japan,2024,SQL Injection,Education,82.52,788243,Insider,Social Engineering,VPN,38
+event,SQL Injection | Australia | Retail,global_cyber_threats_kaggle,Australia,2019,SQL Injection,Retail,13.96,496667,Unknown,Zero-day,Antivirus,45
+event,Phishing | Russia | Banking,global_cyber_threats_kaggle,Russia,2017,Phishing,Banking,94.15,963192,Hacker Group,Weak Passwords,VPN,7
+event,Malware | Russia | Telecommunications,global_cyber_threats_kaggle,Russia,2023,Malware,Telecommunications,95.0,338867,Nation-state,Unpatched Software,AI-based Detection,34
+event,Man-in-the-Middle | France | Retail,global_cyber_threats_kaggle,France,2022,Man-in-the-Middle,Retail,31.4,264380,Insider,Zero-day,VPN,37
+event,Man-in-the-Middle | Germany | Banking,global_cyber_threats_kaggle,Germany,2017,Man-in-the-Middle,Banking,88.03,587213,Unknown,Weak Passwords,AI-based Detection,32
+event,SQL Injection | Brazil | Banking,global_cyber_threats_kaggle,Brazil,2019,SQL Injection,Banking,27.64,826256,Nation-state,Zero-day,VPN,50
+event,SQL Injection | UK | Retail,global_cyber_threats_kaggle,UK,2020,SQL Injection,Retail,56.3,142291,Nation-state,Weak Passwords,VPN,29
+event,Malware | USA | Telecommunications,global_cyber_threats_kaggle,USA,2024,Malware,Telecommunications,0.71,28436,Unknown,Unpatched Software,Encryption,66
+event,Ransomware | Brazil | Healthcare,global_cyber_threats_kaggle,Brazil,2023,Ransomware,Healthcare,30.45,480773,Hacker Group,Weak Passwords,Encryption,52
+event,Malware | Brazil | IT,global_cyber_threats_kaggle,Brazil,2022,Malware,IT,4.08,291590,Hacker Group,Zero-day,Antivirus,22
+event,Phishing | UK | Retail,global_cyber_threats_kaggle,UK,2022,Phishing,Retail,26.63,725905,Hacker Group,Zero-day,VPN,54
+event,Malware | Australia | Government,global_cyber_threats_kaggle,Australia,2020,Malware,Government,35.96,982719,Unknown,Social Engineering,Encryption,26
+event,Ransomware | France | Government,global_cyber_threats_kaggle,France,2024,Ransomware,Government,52.85,927623,Nation-state,Weak Passwords,Firewall,29
+event,Malware | Australia | Retail,global_cyber_threats_kaggle,Australia,2016,Malware,Retail,45.71,461668,Nation-state,Unpatched Software,Firewall,10
+event,Phishing | UK | Banking,global_cyber_threats_kaggle,UK,2020,Phishing,Banking,3.84,241282,Hacker Group,Social Engineering,Encryption,55
+event,SQL Injection | USA | Banking,global_cyber_threats_kaggle,USA,2017,SQL Injection,Banking,9.08,895507,Unknown,Social Engineering,AI-based Detection,52
+event,DDoS | Russia | Healthcare,global_cyber_threats_kaggle,Russia,2020,DDoS,Healthcare,49.02,382327,Insider,Zero-day,VPN,30
+event,Malware | Germany | Banking,global_cyber_threats_kaggle,Germany,2018,Malware,Banking,63.81,347441,Hacker Group,Social Engineering,Firewall,58
+event,Man-in-the-Middle | UK | Telecommunications,global_cyber_threats_kaggle,UK,2020,Man-in-the-Middle,Telecommunications,59.32,848419,Insider,Unpatched Software,VPN,27
+event,DDoS | Brazil | IT,global_cyber_threats_kaggle,Brazil,2016,DDoS,IT,13.52,535205,Hacker Group,Social Engineering,AI-based Detection,53
+event,Man-in-the-Middle | China | Banking,global_cyber_threats_kaggle,China,2018,Man-in-the-Middle,Banking,9.77,881294,Insider,Unpatched Software,AI-based Detection,3
+event,DDoS | Australia | Banking,global_cyber_threats_kaggle,Australia,2017,DDoS,Banking,16.58,744201,Hacker Group,Zero-day,VPN,7
+event,DDoS | Germany | Government,global_cyber_threats_kaggle,Germany,2016,DDoS,Government,22.48,10438,Nation-state,Unpatched Software,Encryption,10
+event,DDoS | Australia | Retail,global_cyber_threats_kaggle,Australia,2020,DDoS,Retail,31.36,449936,Insider,Weak Passwords,VPN,52
+event,DDoS | Brazil | Education,global_cyber_threats_kaggle,Brazil,2017,DDoS,Education,41.63,249211,Insider,Zero-day,AI-based Detection,59
+event,Phishing | France | Retail,global_cyber_threats_kaggle,France,2024,Phishing,Retail,44.98,827399,Nation-state,Weak Passwords,AI-based Detection,25
+event,SQL Injection | UK | Education,global_cyber_threats_kaggle,UK,2018,SQL Injection,Education,16.23,912558,Nation-state,Unpatched Software,Antivirus,69
+event,Malware | India | Education,global_cyber_threats_kaggle,India,2023,Malware,Education,95.97,629490,Hacker Group,Zero-day,VPN,38
+event,DDoS | Japan | Retail,global_cyber_threats_kaggle,Japan,2019,DDoS,Retail,78.78,214152,Insider,Weak Passwords,Firewall,7
+event,DDoS | USA | IT,global_cyber_threats_kaggle,USA,2022,DDoS,IT,74.59,281698,Insider,Social Engineering,Encryption,18
+event,Ransomware | Japan | Healthcare,global_cyber_threats_kaggle,Japan,2020,Ransomware,Healthcare,41.88,93314,Hacker Group,Unpatched Software,VPN,24
+event,Phishing | Brazil | Banking,global_cyber_threats_kaggle,Brazil,2023,Phishing,Banking,71.86,151590,Nation-state,Zero-day,Antivirus,30
+event,SQL Injection | UK | Government,global_cyber_threats_kaggle,UK,2021,SQL Injection,Government,39.03,986196,Nation-state,Weak Passwords,Encryption,11
+event,Man-in-the-Middle | France | Education,global_cyber_threats_kaggle,France,2017,Man-in-the-Middle,Education,49.94,640572,Hacker Group,Social Engineering,Firewall,51
+event,Phishing | France | Telecommunications,global_cyber_threats_kaggle,France,2019,Phishing,Telecommunications,28.88,96640,Unknown,Social Engineering,Antivirus,60
+event,Man-in-the-Middle | Germany | Retail,global_cyber_threats_kaggle,Germany,2015,Man-in-the-Middle,Retail,63.65,311253,Nation-state,Weak Passwords,AI-based Detection,36
+event,SQL Injection | Japan | IT,global_cyber_threats_kaggle,Japan,2018,SQL Injection,IT,69.19,33209,Insider,Unpatched Software,AI-based Detection,66
+event,Man-in-the-Middle | Brazil | Healthcare,global_cyber_threats_kaggle,Brazil,2019,Man-in-the-Middle,Healthcare,7.44,739981,Unknown,Social Engineering,Antivirus,54
+event,Ransomware | China | Retail,global_cyber_threats_kaggle,China,2021,Ransomware,Retail,12.97,425647,Unknown,Zero-day,Antivirus,4
+event,SQL Injection | UK | Education,global_cyber_threats_kaggle,UK,2022,SQL Injection,Education,66.24,678876,Hacker Group,Social Engineering,AI-based Detection,11
+event,SQL Injection | India | Government,global_cyber_threats_kaggle,India,2024,SQL Injection,Government,28.13,244429,Hacker Group,Zero-day,AI-based Detection,8
+event,SQL Injection | France | Government,global_cyber_threats_kaggle,France,2018,SQL Injection,Government,36.14,668774,Unknown,Social Engineering,Firewall,61
+event,SQL Injection | Japan | Healthcare,global_cyber_threats_kaggle,Japan,2023,SQL Injection,Healthcare,45.38,172628,Insider,Weak Passwords,Encryption,4
+event,Ransomware | France | Healthcare,global_cyber_threats_kaggle,France,2017,Ransomware,Healthcare,88.79,332214,Nation-state,Social Engineering,Antivirus,16
+event,Ransomware | Russia | Telecommunications,global_cyber_threats_kaggle,Russia,2015,Ransomware,Telecommunications,64.68,716832,Hacker Group,Social Engineering,VPN,67
+event,Man-in-the-Middle | USA | Banking,global_cyber_threats_kaggle,USA,2021,Man-in-the-Middle,Banking,64.96,485702,Unknown,Unpatched Software,Firewall,51
+event,Man-in-the-Middle | Brazil | Education,global_cyber_threats_kaggle,Brazil,2024,Man-in-the-Middle,Education,34.42,960625,Nation-state,Weak Passwords,Firewall,48
+event,Phishing | USA | Education,global_cyber_threats_kaggle,USA,2019,Phishing,Education,97.32,849084,Nation-state,Zero-day,VPN,62
+event,Malware | Germany | Banking,global_cyber_threats_kaggle,Germany,2016,Malware,Banking,84.54,517353,Nation-state,Social Engineering,Antivirus,41
+event,Man-in-the-Middle | USA | Retail,global_cyber_threats_kaggle,USA,2017,Man-in-the-Middle,Retail,74.57,502149,Hacker Group,Weak Passwords,AI-based Detection,29
+event,Man-in-the-Middle | Australia | Banking,global_cyber_threats_kaggle,Australia,2019,Man-in-the-Middle,Banking,27.0,286038,Nation-state,Social Engineering,Encryption,43
+event,Man-in-the-Middle | Germany | Retail,global_cyber_threats_kaggle,Germany,2023,Man-in-the-Middle,Retail,23.28,651963,Insider,Unpatched Software,AI-based Detection,53
+event,Man-in-the-Middle | Germany | IT,global_cyber_threats_kaggle,Germany,2022,Man-in-the-Middle,IT,65.86,978868,Insider,Weak Passwords,AI-based Detection,39
